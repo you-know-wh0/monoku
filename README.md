@@ -1,7 +1,9 @@
 # Monoku
 
 A clean, distraction-free Sudoku game built with Next.js, React, and TypeScript.
-Monochrome design. Two themes. Six features. No clutter.
+Monochrome design. Two themes. No clutter.
+
+🔗 **Live:** [mon0ku.vercel.app](https://mon0ku.vercel.app)
 
 ---
 
