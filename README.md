@@ -1,14 +1,69 @@
-# Mini Sudoku 🧩
+# Monoku
 
-A simple Sudoku game that you can run in the terminal. Here's a brief explanation of how it works:
+A clean, distraction-free Sudoku game built with Next.js, React, and TypeScript.
+Monochrome design. Two themes. Six features. No clutter.
 
-It generates a solved Sudoku grid.
-It creates a puzzle by removing a specified number of cells from the solved grid.
-It allows the player to input row, column and number to fill in the puzzle.
-It checks if the input is correct and updates the puzzle accordingly.
-The game continues until the puzzle is solved.
-The game will prompt you to enter a difficulty level (number of empty cells) and then allow you to play by entering row, column and number for each move.
+---
 
-## 🚀 How to Run
+## Features
+
+- **Puzzle Generation** — Unique-solution puzzles across four difficulty levels (Easy, Medium, Hard, Expert) using randomized backtracking and solution counting
+- **Interactive Board** — Click or arrow-key navigation, row/column/box highlighting, same-number highlighting, and live conflict detection
+- **Notes Mode** — Toggle pencil marks with `N`; notes auto-clear from related cells when a final number is placed
+- **Hint Engine** — Logical deductions using Naked Singles and Hidden Singles, with step-by-step explanations and a direct reveal fallback
+- **Undo / Redo** — Full board and notes history; mistakes are permanent and never rolled back
+- **Timer & Tracking** — Accurate elapsed timer with pause/resume, mistake counter, and hint counter
+- **Light & Dark Theme** — Instant toggle, persisted in `localStorage`
+- **Responsive** — Playable on desktop, tablet, and mobile
+
+---
+
+## Tech Stack
+
+- [Next.js 15](https://nextjs.org/) with App Router
+- [React 18](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+
+---
+
+## Getting Started
+
 ```bash
-python -m game.sudoku
+git clone https://github.com/you-know-wh0/monoku.git
+cd monoku
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## Keyboard Shortcuts
+
+| Key | Action |
+|---|---|
+| `1` – `9` | Enter number |
+| `Backspace` / `Delete` | Erase cell |
+| `N` | Toggle notes mode |
+| `Arrow keys` | Navigate cells |
+| `Ctrl + Z` | Undo |
+| `Ctrl + Y` | Redo |
+
+---
+
+## Scripts
+
+```bash
+npm run dev      # Start development server
+npm run build    # Build for production
+npm run start    # Start production server
+npm run lint     # Run ESLint
+```
+
+---
+
+## Roadmap
+
+I love playing Sudoku, so I decided to build my own version from scratch as a personal project. More features are planned for future versions. Contributions and suggestions are welcome.
