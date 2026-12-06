@@ -1,4 +1,5 @@
 'use client';
+import { Sun, Moon } from 'lucide-react';
 import type { Difficulty } from '@/lib/sudoku/types';
 
 interface Props {
@@ -20,7 +21,9 @@ export function GameHeader({ difficulty, timerDisplay, mistakes, hintsUsed, them
       </div>
       <div className="h-r">
         <button className="btn" onClick={onNewGame}>New Game</button>
-        <button className="btn ico" onClick={onToggleTheme}>{theme === 'dark' ? '☀' : '☾'}</button>
+        <button className="btn ico" onClick={onToggleTheme} aria-label="Toggle theme">
+          {theme === 'dark' ? <Sun size={15} /> : <Moon size={15} />}
+        </button>
       </div>
     </header>
   );
