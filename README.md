@@ -44,4 +44,4 @@ Monochrome design. Two themes. No clutter.
 
 ## Roadmap
 
-I love playing Sudoku, so I decided to build my own version from scratch as a personal project. More features are planned for future versions. Contributions and suggestions are welcome 🖤.
+I love playing Sudoku, so I decided to build my own version from scratch as a personal project. More features are planned for future versions. Contributions and suggestions are welcome 🖤
